@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+background-image: url(Kratos.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-clip: border-box;
+}
+.logo{
+    margin-top: 0px;
+    display: flex;
+}
+.logo img{
+    width: 800px;
+    height: 200px;
+    margin-left:20px ;
+}
+.playnow{
+    background-color:rgb(218, 63, 63);
+    margin-left: 350px;
+    height: 100px;
+    width: 300px;
+    margin-top:50px ;
+    border-style: none;
+    color: aliceblue;
+    font-size: 32px;
+    font-weight: bolder;
+}
+.playnow:hover{
+    background-color: rgb(241, 61, 61);
+    cursor: pointer;
+    .pff{
+        transform: scale(1.02);
+    }
+}
+.playnow a{
+    text-decoration: none;
+    color: aliceblue;
+}
+.text{
+    display: flex;
+    color: aliceblue;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* margin-top: 10px; */
+    margin-left: 20px;
+}
+.tex{
+    width: 50vw;
+}
+.gameplay{
+    margin-left: 330px;
+}
+.categories{
+    margin: 30px;
+}
+.categories button{
+    margin-right: 2px;
+}
+.categories :nth-child(5){
+    padding: 0px 5px;
+}
+.categories :nth-child(6){
+    padding: 0px 2px;
+}
+.categories button:hover{
+    transform: scale(1.09);
+}
+.avl{
+    margin-top: 40px;
+    font-size: 48px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    color: rgb(250, 250, 250);
+    margin-left: 20px;
+}
+.plats img{
+    margin-top: 55px;
+    margin-right: 50px;
+    width: 150px;
+    height: 150px;
+}
+.sony{
+    margin-left: 1440px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 32px;
+    color: aliceblue;
+}
+.plats img:hover{
+    transform: scale(1.1);
+}
